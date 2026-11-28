@@ -18,6 +18,9 @@ final class TwitterProfileReference implements Model
         public readonly TwitterSubscriptions $subscriptions,
         public readonly TwitterVerification $verification,
         public readonly TwitterVisibility $visibility,
+        /**
+         * Deprecated: X stopped sending this in November 2026. Every field inside is always null.
+         */
         public readonly TwitterWithheld $withheld,
         public readonly ?TwitterImage $avatar = null,
         public readonly ?TwitterImage $banner = null,
@@ -26,8 +29,14 @@ final class TwitterProfileReference implements Model
         public readonly ?string $displayName = null,
         public readonly ?string $externalUrl = null,
         public readonly ?string $handle = null,
+        /**
+         * Deprecated: X stopped sending this in November 2026. It is always null.
+         */
         public readonly ?bool $hasCustomTimelines = null,
         public readonly ?string $id = null,
+        /**
+         * Deprecated: X stopped sending this in November 2026. It is always null.
+         */
         public readonly ?bool $isLifelineInstitution = null,
         public readonly ?bool $isPrivate = null,
         public readonly ?bool $isSuspended = null,
