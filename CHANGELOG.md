@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.12](https://github.com/openhandlehq/openhandle-php/compare/v1.2.11...v1.2.12) (2026-11-28)
+
+
+### Features
+
+* sync API contract ([1e86d8a](https://github.com/openhandlehq/openhandle-php/commit/1e86d8abb81b9246fabc72a08287d3db30078d8d))
+* sync SDK source ([67309c2](https://github.com/openhandlehq/openhandle-php/commit/67309c289f451c1c8f6568632a17bc049fb74fc4))
+
 ## [1.2.11](https://github.com/openhandlehq/openhandle-php/compare/v1.2.10...v1.2.11) (2026-11-23)
 
 
