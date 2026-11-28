@@ -14,6 +14,9 @@ final class TwitterImage implements Model
     public function __construct(
         public readonly ?string $altText = null,
         public readonly ?int $height = null,
+        /**
+         * Deprecated: X stopped sending this in November 2026. It is always null.
+         */
         public readonly ?bool $isNft = null,
         public readonly ?string $role = null,
         public readonly ?string $shape = null,

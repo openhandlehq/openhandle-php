@@ -16,6 +16,10 @@ final class TwitterCommunityNote implements Model
         public readonly ?TwitterNotePresentation $presentation = null,
         public readonly ?TwitterRichText $preview = null,
         public readonly ?string $shortTitle = null,
+        /**
+         * Deprecated: X stopped sending the note summary in November 2026. It is always null. Read the note
+         * text from preview.
+         */
         public readonly ?TwitterRichText $summary = null,
         public readonly ?string $title = null,
         public readonly ?string $url = null,
